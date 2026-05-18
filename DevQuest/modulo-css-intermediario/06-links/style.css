@@ -1,0 +1,18 @@
+a {
+    cursor: progress;
+    margin: 10px;
+    padding: 10px;
+}
+
+a:visited {
+    color: burlywood;
+}
+
+a:active {
+    color: brown;
+}
+
+a:hover {
+    background-color: rgba(10, 59, 108, 0.6);
+    color: chartreuse;
+}

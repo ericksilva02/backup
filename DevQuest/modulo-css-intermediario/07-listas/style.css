@@ -1,0 +1,25 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+ul {
+    /* list-style-position: inside; */
+    list-style: square inside url(./images/icone\ \(1\).png);
+    background-color:antiquewhite;
+}
+
+ol {
+    background-color: rgb(148, 197, 199);
+    list-style: square inside url(./images/icone\ \(1\).png);
+}
+
+ul li {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+ol li {
+    border: 1px solid black;
+    padding: 10px;
+}

@@ -1,0 +1,19 @@
+@media (max-width:440px) {
+    body {
+        background-color: #F7F7F7;
+    }
+
+    .container {
+        grid-template-areas: 
+        "featured-video"
+        "advertising"
+        "recommended-videos";
+        grid-template-columns: minmax(300px, auto);
+        grid-template-rows: minmax(300px, auto);
+        padding: 15px;
+    }
+
+    .advertising img {
+        width: 100%;
+    }
+}
